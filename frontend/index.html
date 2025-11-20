@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Login View -->
+        <div id="login-view">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="text" id="login-name" placeholder="Name" required>
+                <input type="password" id="login-pin" placeholder="PIN" required>
+                <button type="submit">Login</button>
+            </form>
+            <p id="login-error" class="error"></p>
+        </div>
+
+        <!-- Main App View (hidden by default) -->
+        <div id="main-view" style="display: none;">
+            <div class="header">
+                <h2>Welcome, <span id="user-name"></span>!</h2>
+                <button id="logout-button">Logout</button>
+            </div>
+            
+            <div class="balance-card">
+                <h3>Your Balance</h3>
+                <p id="balance-amount">$0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Make a Transfer</h3>
+                <form id="transfer-form">
+                    <input type="text" id="receiver-name" placeholder="Recipient's Name" required>
+                    <input type="number" id="transfer-amount" placeholder="Amount" required>
+                    <button type="submit">Send</button>
+                </form>
+                <p id="transfer-status"></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
